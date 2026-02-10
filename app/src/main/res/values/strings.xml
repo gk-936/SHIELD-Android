@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="accessibility_service_description">Detects ransomware locker behavior by monitoring window focus patterns</string>
+</resources>
